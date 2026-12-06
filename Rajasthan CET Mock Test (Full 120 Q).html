@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rajasthan CET Mock Test (Full 120 Q)</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1b1f2a;--bd:#d9dce6;--ac:#2f5bea;--ok:#1a8f4c;--no:#d23b3b;--sk:#8a8f9c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161c;--card:#1d2029;--tx:#e8eaf0;--bd:#333847;--ac:#6c8cff;--ok:#43c47a;--no:#ff6b6b;--sk:#8a90a0}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:8px 0;z-index:5}
+.tm{font-weight:700;font-variant-numeric:tabular-nums}
+button{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;padding:9px 14px;cursor:pointer}
+button.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.o{display:block;width:100%;text-align:left;margin:8px 0}
+.o.s{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 18%,var(--card))}
+.pal{display:flex;flex-wrap:wrap;gap:6px}.pal button{width:40px;padding:6px 0;font-size:13px}
+.pal .a{background:var(--ac);color:#fff;border-color:var(--ac)}.pal .e{background:var(--sk);color:#fff;border-color:var(--sk)}.pal .c{outline:2px solid var(--tx)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.g div{border:1px solid var(--bd);border-radius:10px;padding:10px;text-align:center}.g b{display:block;font-size:22px}
+.ok{color:var(--ok)}.no{color:var(--no)}.sk{color:var(--sk)}
+.rv{border-left:4px solid var(--bd);padding-left:10px;margin:10px 0;font-size:14px}.rv.ok{border-color:var(--ok);color:inherit}.rv.no{border-color:var(--no);color:inherit}.rv.sk{border-color:var(--sk);color:inherit}
+.hide{display:none}.row{display:flex;justify-content:space-between;gap:8px;margin-top:10px;flex-wrap:wrap}.note{font-size:12px;opacity:.75}
+</style></head><body><div class="w">
+<div id="start" class="card"><h2>Rajasthan CET Mock Test</h2>
+<p>120 Questions · 240 Marks · 2½ Hours</p>
+<p>Marking: <b class="ok">+2</b> sahi · <b class="no">−2/3</b> galat · <b>0</b> option (E) "Question not attempted" ya unattempted.</p>
+<button class="p" onclick="go()">Start Test</button></div>
+<div id="test" class="hide">
+<div class="top"><span class="tm" id="tm"></span><span id="cnt"></span><button class="p" onclick="fin(true)">Submit</button></div>
+<div id="cf" class="card hide"><b>Test submit karna hai?</b><div class="row"><button class="p" onclick="window._c=1;fin(true)">Haan, Submit</button><button onclick="$('cf').classList.add('hide')">Wapas jao</button></div></div>
+<div class="card"><div id="q" style="font-weight:600;margin-bottom:6px;line-height:1.5"></div><div id="os"></div>
+<div class="row"><button onclick="mv(-1)">← Prev</button><button onclick="mv(1)">Next →</button></div></div>
+<div class="card"><div class="pal" id="pal"></div></div></div>
+<div id="res" class="hide"></div>
+</div>
+<script>
+const D=`
+Match List-I (Target Beneficiary) with List-II (Initiative):~a. Senior citizens aged 70+  b. Traditional artisans & craftspeople  c. Adolescent girls 16–18 yrs  d. SC/ST & Women greenfield entrepreneurs~I. NAVYA Initiative  II. Ayushman Vay Vandana Yojana  III. Stand-Up India Scheme  IV. PM-Vishwakarma Scheme|a-I, b-II, c-III, d-IV|a-II, b-IV, c-I, d-III|a-II, b-III, c-IV, d-I|a-III, b-IV, c-I, d-II|B
+With reference to Skyroot Aerospace's Vikram series and India's private space ecosystem, which statement is correct?|Mission Prarambh (2022) placed India as the third country to achieve private orbital launch|Mission Prarambh (2022) successfully placed satellites into Low Earth Orbit|Vikram-1 deployed its orbital payloads during its flight under Mission Gaganyaan|Mission Aagaman (2026) served as the maiden orbital test flight for the 4-stage Vikram-1 rocket|D|1
+How did the 86th Constitutional Amendment Act, 2002 structurally link the Right to Education with individual responsibilities?|By transferring complete school management to local panchayats|By making education free for all age groups and removing all related DPSPs|By enforcing strict penalties and cancelling citizenship of parents who fail to send children to school|By creating a fundamental right for children under Art. 21A and a fundamental duty for parents under Art. 51A(k)|D
+Which world-record-holding javelin thrower and two-time Paralympic gold medalist from Churu, Rajasthan, was elected President of the Paralympic Committee of India (PCI)?|Sundar Singh Gurjar|Devendra Jhajharia|Krishna Nagar|Sumit Antil|B
+Under the Rajasthan Public Examination (Measures for Prevention of Unfair Means in Recruitment) Act 2022 and Amendment Act 2023, maximum fine up to -|₹10 lacs|₹10 crores|₹50 lacs|₹1 crore|B
+Who is selected as Vice Chairperson of the Asian Boxing Athletes Committee?|Arundhati Choudhary|Ajay Singh|Mary Kom|Vijender Singh|A
+Under the flagship Atal Gyan Kendras initiative in Rajasthan Gram Panchayats, which statement is correct regarding structure, facilities and phased roll-out?|Funded entirely by private CSR and targets only urban municipal ward offices|Phase-I targets Gram Panchayat headquarters with population exceeding 3,000, with cubicle-based e-libraries, study material and career guidance|Centers function exclusively as e-Mitra payment kiosks and prohibit self-study|Lump-sum cash stipend of ₹10,000 per month to every registered student|B|1
+Which Act primarily regulates conduct of elections, nomination of candidates, election procedures and settlement of election disputes in India?|Election Commission Act|Representation of the People Act, 1950|Representation of the People Act, 1951|Citizenship Act, 1955|C
+Which Constitutional Amendment Act incorporated Fundamental Duties, and in which year?|86th Amendment Act, 2002|44th Amendment Act, 1978|73rd Amendment Act, 1992|42nd Amendment Act, 1976|D
+Which statement best explains the jurisdiction of a High Court under Article 226?|It can issue writs for Fundamental Rights as well as other legal rights|It can issue writs only for Fundamental Rights|It can issue writs only in criminal matters|It cannot issue writs against public authorities|A
+Who exercises the real executive authority in the State of Rajasthan?|Governor|Chief Minister|Chief Secretary|Speaker of the State Legislative Assembly|B
+Which function is NOT one of the four major functions of the Parliament of India?|Law-making (Legislative Function)|Judicial review of the Constitution|Executive accountability|Constitutional functions|B
+In the Rajasthan Legislative Assembly, whose certification decides whether a Bill is a Money Bill?|Governor of Rajasthan|Chief Secretary of Rajasthan|Speaker of the Legislative Assembly|Chief Minister of Rajasthan|C
+Which constitutional authority presides over proceedings of the State Legislative Assembly and maintains order during sessions?|Governor|Chief Minister|Minister of Parliamentary Affairs|Speaker of Legislative Assembly|D
+Reasons of Bhil Rebellion in Udaipur in 1818?~a. British efforts to impose taxes on the Bhil  b. Bhil suppression policies of British  c. James Tod tried to bring the Bhil under his control  d. James Tod permitted Bhil collecting 'Chowkidari taxes'|a, b and d|a, b and c|b, c and d|a, b, c and d|B|1
+Which community in Rajasthan performs in front of a 'phad' depicting a local folk deity?|Kalbeliyas|Manganiyars|Bhopas|Santhal|C
+The poetic compositions "Rupak" mainly describe:|Achievements of a dynasty or an individual|Performance of religious rituals|Trials and tribulations of journeys|Folk songs based on love|A|1
+The Marwar (Jodhpur) school of painting mainly shows:|Scenes of sea voyages and ports|Buddhist monks and monasteries|Scenes from lives of Mughal emperors only|Romance as central theme with legendary lovers like Dhola-Maru|D
+Nathdwara is famous for enshrining which form of Lord Krishna?|Venugopal|Dwarkadhish|Govardhana Giridhari|Bal Gopal / Shrinathji|D
+Which are correctly matched?~a. Marwar Festival – Mount Abu  b. Desert Festival – Jaisalmer  c. Braj Holi Festival – Bharatpur  d. Camel Festival – Bikaner|a and b|a and c|a, b and d|b, c and d|D
+Arrange hill stations of Himalayas from West to East:~a. Nainital  b. Mussoorie  c. Darjeeling  d. Shimla|a, b, c, d|c, b, a, d|d, b, a, c|c, b, d, a|C
+When visible light travels through vacuum, which colour has the highest energy?|Violet|Green|Yellow|Red|A
+A, B, C, D, E and F are six members of a family. B is the son of C but C is not the mother of B. A and C are married couple. E is the brother of C. D is the daughter of A. F is the brother of B. How many male members are there in the family?|1|2|3|4|D
+Consider the series: 5, 15, 30, 50, ......... Find the sum of the 6th and 9th term of this series.|330|340|350|365|A
+Complete the series: ELEPHANT, ANTELEPH, EPHANTEL, TELEPHAN, __?__|NAHPELET|HANTELEP|HANPELET|NAHTELEP|B
+If the time on an analog clock is 6:30, what would be the time as seen in a mirror?|9:30|5:30|12:00|12:30|B
+If 23rd February of a non-leap year is a Monday, then 15th March of that year will be which day?|Sunday|Monday|Saturday|Tuesday|A
+Pie chart shows percentage distribution of prize money among A, B, C, D, E: A 30%, B 15%, C 10%, D 25%, E 20%. If D was awarded ₹12,500 then how much was A awarded?|₹15,000|₹15,500|₹17,000|₹17,500|A
+Which key change has been introduced under the VB-G RAM G Act, 2025, which replaced MGNREGA (2005)?|Reduction of guaranteed workdays from 100 to 75|Statutory guarantee of 125 days wage employment per rural household per financial year|Complete removal of central sponsorship, shifting 100% burden to states|Elimination of all water security and climate resilience measures|B
+Which demographic feature is used as a primary economic indicator of a state's human resource quality and workforce capability?|Population density|Crude birth rate|Literacy rate|Migration patterns|C
+What is the major obstacle today in the economic development of Rajasthan?|Hot climates|Illiteracy|Financial resource constraints|Water scarcity|D|1
+Which sector currently contributes the most to Rajasthan's GSVA at current prices?|Agriculture|Industry|Services (Tertiary Sector)|Mining|C
+Which component represents the largest share within Rajasthan's Own Tax Revenue receipts?|State Excise Duty|Stamps and Registration Fees|State Goods and Services Tax (SGST)|Taxes on Vehicles|C|1
+The functional group present in Butanone is:|Aldehyde|Ketone|Carboxylic acid|Alcohol|B
+In which compound is –OH (Alcohol) the functional group?|Butanone|Butanol|Butanoic Acid|Butanal|B
+Which of the following do NOT have significant iron ore reserves in Rajasthan?|Kolihan and Gudamalani|Dabla and Nathara ki Pal|Nathara ki Pal and Morija-Banol|Morija-Banol and Dabla|A|1
+In which parts of Rajasthan is alluvial soil dominantly found?|Northern and Western|Northern and Eastern|Western and Southern|Southern Only|B
+Statement (I): The relocation task of tigers in Sariska Tiger Reserve was a failure.~Statement (II): Sariska Wildlife Sanctuary was recognized as Sariska Tiger Reserve in 1979.|Both (I) and (II) are true|Both (I) and (II) are false|(I) true but (II) false|(I) false but (II) true|D|1
+Statement (I): Khandar Fort was long ruled by Sisodia Kings of Mewar after which it was taken over by Britishers.~Statement (II): It is believed that King of Khandar Fort never lost a battle.|Both (I) and (II) are true|Both (I) and (II) are false|(I) true but (II) false|(I) false but (II) true|B|1
+According to 2011 census, sex ratio of Rajasthan was ____ females per 1000 males and ____ per 1000 males in 2001.|940, 928|879, 928|928, 921|940, 921|C
+Arrange rivers of Rajasthan from North to South:~a. Ghaggar  b. Jojri  c. Banas  d. Mahi|a, b, c, d|d, b, c, a|b, a, d, c|c, b, d, a|A
+Statement (I): Tropical cyclones cause light rainfall in Rajasthan during winter season, called 'Mavath' locally.~Statement (II): Rajasthan receives 25% of its total rainfall during Autumn under the influence of winter monsoon winds.|Both (I) and (II) are true|Both (I) and (II) are false|(I) true but (II) false|(I) false but (II) true|B
+For a conscious adult who is choking and cannot breathe, speak or cough, the most appropriate action is:|Give water to drink|Lay the person flat|Back blows combined with abdominal thrusts|Ask the person to rest|C
+Untrained bystanders are advised hands-only (compression-only) CPR mainly because:|Rescue breaths are always harmful|It maintains circulation and is easier to perform correctly|It is the only legally permitted method|Compression immediately restarts the heart|B
+Marijuana is obtained from the plant:|Papaver somniferum|Erythroxylum coca|Cannabis sativa|Atropa belladonna|C
+Recommended sleep for teenagers (13–18 years) for healthy growth and concentration is about:|2–4 hours|4–6 hours|8–10 hours|12–14 hours|C
+Which is NOT typically associated with social media addiction?|Depression|High self-esteem|Reduced skills|Sleep disruptions|B
+Which statement best describes the characteristic of versatility in a computer?|Performs arithmetic operations at very high speed|Can execute a wide variety of tasks without requiring hardware changes|Stores data permanently even when power is switched off|Performs every calculation with the same accuracy|B
+Which is an example of secondary storage?|RAM|ROM|PROM|Hard Disk|D
+Match eminent personalities with contributions:~List-I: a. Dr. B. R. Ambedkar  b. Dr. Rajendra Prasad  c. Nandalal Bose  d. Prem Behari Narain Raizada~List-II: I. Illustrated the Constitution  II. Chairman of the Drafting Committee  III. Chairman (President) of the Constituent Assembly  IV. Handwrote the original Constitution|a-II, b-III, c-I, d-IV|a-I, b-II, c-III, d-IV|a-I, b-II, c-IV, d-III|a-III, b-IV, c-I, d-II|A
+Assertion (A): Panchayats are primarily responsible for conducting elections to the State Legislative Assembly.~Reason (R): Panchayats enable villagers to participate directly in local decision-making and governance.|Both (A) and (R) correct and (R) is the correct explanation of (A)|Both correct but (R) is not the correct explanation of (A)|(A) is correct but (R) is not correct|(A) is not correct but (R) is correct|D
+Primary lifeline for irrigation and drinking water in arid and western desert districts of Rajasthan?|Chambal Valley Project|Indira Gandhi Canal Project|Mahi Bajaj Sagar Project|Sardar Sarovar Project|B
+Which district of Rajasthan became the first in India to launch Panchayati Raj System on October 2, 1959?|Jaipur|Nagaur|Jodhpur|Ajmer|B
+Pradhan Mantri Jan Dhan Yojana (PMJDY) started in the year -|2014|2015|2019|2024|A
+'Mukhyamantri Yuva Swarozgar Yojana' was launched during _______ in Rajasthan.|January, 2023|July, 2026|January, 2026|July, 2023|C
+Which mineral is found almost exclusively (100% produced) in Rajasthan?|Copper|Wollastonite|Limestone|Bauxite|B
+If in a certain language GAME is coded as EYKC and SPORT as QNMPR, how is FIELD coded?|HKGNF|DGCJB|GJFME|EHDKC|B
+Four persons L, M, J, K sit on four sides of a square table facing the centre. M is opposite K and L is on the right of K. If L is facing East, which direction is M facing?|West|East|North|South|C
+A cuboid of 9 × 12 × 18 cm³ is cut into identical smaller cubes of 3 cm side. How many smaller cubes?|72|90|98|121|A
+30% of a number when subtracted from 91 gives the number itself. Find the number.|65|70|60|75|B
+Average monthly salary of 9 staff is ₹2450. One member whose salary is ₹2650 is transferred. Average salary of remaining 8?|₹3025|₹2425|₹2625|₹2825|B
+In an examination, 2000 candidates, 900 were boys, rest girls. If 32% of boys and 38% of girls passed, total percentage of failed candidates is:|35.3%|64.7%|68.5%|70%|B
+4 men and 3 women finish a job in 6 days. 5 men and 7 women do it in 4 days. How long will 1 man and 1 woman take?|22 2/7 days|22 1/2 days|5 1/7 days|12 7/22 days|A
+What type of chemical reaction occurs when electricity is passed through water using graphite rods as electrodes?|Combination|Decomposition|Displacement|Double displacement|B
+Identify oxidised and reduced substances: 4Na(s) + O₂(g) → 2Na₂O(s)|O₂ is oxidised and Na is reduced|Only Na is oxidised, nothing is reduced|Na is oxidised and O₂ is reduced|O₂ is oxidised, nothing is reduced|C
+Which is the correct order of reactivity of metals?|K > Mg > Zn > Fe|Fe > Zn > Mg > K|K > Mg > Fe > Zn|Zn > Fe > Mg > K|A
+During summer, water kept in an earthen pot becomes cool because of -|osmosis|transpiration|evaporation|diffusion|C
+Absolute refractive index of Ruby is 1.7. Speed of light in vacuum 3 × 10⁸ m/s. Speed in Ruby (approx):|1.52 × 10⁸ m/s|1.76 × 10⁸ m/s|2.56 × 10⁸ m/s|2.99 × 10⁸ m/s|B
+Which orbit is most suitable for weather satellites that continuously monitor the same region?|Polar orbit|Low Earth orbit|Geostationary orbit|Elliptical orbit|C
+A ray is incident on a plane mirror. If the mirror rotates through 20°, the angle between original and new reflected rays will be:|10°|20°|40°|60°|C
+The Uttarakhand Tragedy of 2013 was the outcome of _________.|Heavy Snowfall and Earthquake|Tropical and Temperate Cyclones|Heavy Rainfall and Glacial Lake Outburst|Tectonic Activity and Tropical Cyclone|C
+Which mountain peaks are located in Himalayan Mountain?|Dhoopgarh and Mount Everest|Saddle Peak and Kanchenjunga|Makalu and Anamudi|Makalu and Kanchenjunga|D
+Which rivers flow westward in India?|Lohit and Penganga|Periyar and Narmada|Lohit and Krishna|Narmada and Sarda|B
+In which part of India is the Lion-tailed Macaque found?|Aravalli Hills|Western Ghats|Northeastern Hills|Andaman Islands|B
+Jim Corbett National Park is situated in ________.|Uttarakhand|West Bengal|Karnataka|Madhya Pradesh|A
+What is greenhouse effect?|Warming of Earth's surface caused by gases present in atmosphere|Cooling of temperature by developing greenhouses|Development of houses covered in green vegetation|Reflection of sunlight by the Earth's surface|A
+Statement (I): Aravalli Mountain ranges are the part of ancient Gondwana Land.~Statement (II): Aravalli is one of the oldest mountain ranges in the world.|Both (I) and (II) are true|Both (I) and (II) are false|(I) true but (II) false|(I) false but (II) true|D|1
+A plotter is preferred over a printer when the output primarily consists of:|Business letters and reports|Engineering drawings and maps|Large quantities of official letters|Question papers and OMR sheets|B
+Which formula correctly returns the highest value in range B2:B15 in MS Excel?|=HIGH(B2:B15)|=MAX(B2:B15)|=TOP(B2:B15)|=LARGEST(B2:B15)|B
+Which PowerPoint feature is used to create a continuous self-running presentation for exhibitions or information kiosks?|Presenter View|Set Up Slide Show|Slide Sorter|Notes Master|B
+What was the most distinctive feature of legendary Dungji-Jawaharji's resistance activities during the Revolt of 1857?|Both looted British Cantonments and inspired people with benevolent efforts towards poorer sections|Used disturbances primarily to secure political concessions while maintaining regional influence|Concentrated on negotiating with princely authorities rather than armed resistance|Aligned with colonial administration to suppress local chiefs|A
+Which statement about the Guhil dynasty is correct?|According to Gaurishankar Hirachand Ojha, Guhil established his rule around 566 AD|Abul Fazl considered the Guhilas descendants of rulers of Vallabhi|Nainasi and Gopinath Sharma described the Guhilas as Kshatriyas|The Guhilas ruled Bikaner|A|1
+Which finds have been reported from Gilund?|Iron swords and coins|Clay toys, beads and ivory bangles|Rock paintings and megaliths|Gold ornaments and punch-marked coins|B|1
+Which statements about tribal movements in Rajasthan are correct?~a. Guru Govind Giri began reform movement among Bhils and Garasias in June 1883  b. Samp Sabha movement culminated with massacre of 1,500+ tribals by British in 1913  c. Motilal Tejawat led tribal movement in Mewar against forced labour and unjust taxes  d. Mewar Bhil Corps (formed 1841) participated in suppressing Revolt of 1857|a, b and c|a, c and d|b and d|a, b, c and d|D
+Time taken by Rohan to cover 360 km by motorcycle at 10 m/s?|5 hours|6 hours|8 hours|10 hours|D
+Floor of rectangular room is 15 m × 20 m. Square tiles of side 20 cm cover it. How many tiles?|2400|5200|7500|5250|C
+If the area of a circle is 154 cm², its circumference is:|11 cm|22 cm|44 cm|55 cm|C
+Canvas (m²) required for a conical tent of height 3.5 m and base radius 12 m?|451.43 m²|464.34 m²|471.43 m²|454.34 m²|C
+Ratio of volumes of two cubes is 1331 : 1728. Ratio of their total surface areas?|21 : 23|8 : 11|121 : 144|121 : 225|C
+Which Sanchar Saathi facility lets citizens report suspected fraudulent communications (fake KYC, lottery scams) before financial loss?|Chakshu Reporting Page for Preventive Telecom Fraud Reporting|Cyber Swachhta Kendra|National Cyber Crime Portal|Do Not Disturb (DND) registry|A
+Statement (I): Uttarakhand became the first state in post-independence India to pass a state UCC bill in 2024.~Statement (II): Assam passed its UCC Bill in 2026, which explicitly exempts Scheduled Tribes (STs).|Both (I) and (II) are true|Both (I) and (II) are false|(I) true but (II) false|(I) false but (II) true|A|1
+In January 2026, which national civilian honour was awarded to former Indian Davis Cup player Vijay Amritraj?|Padma Shri|Bharat Ratna|Padma Bhushan|Padma Vibhushan|C|1
+The manager said to the secretary, "Why did you miss the project presentation?" Choose the correct indirect speech.|The manager asked the secretary that why he missed the project presentation|The manager inquired the secretary why did he miss the project presentation|The manager asked the secretary why he had missed the project presentation|The manager asked the secretary why he has missed the project presentation|C
+Although the announcement was made late, _______ was leaked beforehand to the media houses.|a lot information|some information|few information|several information|B
+"A legal document or written statement confirmed by oath or affirmation, used as evidence in a court of law." One-word substitute:|Deed|Subpoena|Warrant|Affidavit|D
+The legal counsel sat _______ the two disputing business partners _______ mediate the agreement.|between and to, respectively|with and on, respectively|beside and under, respectively|over and to, respectively|A
+Standard Hindi technical translation for 'Retirement' in government administration:|सेवानिवृत्ति|पदावनति|अधिवर्षिता|निलंबन|A
+In an official government letter layout, which structural component always follows immediately after recipient's designation and official address block?|Subscription phrase "Yours faithfully"|Descriptive enclosure index list|A clear, underlined 'Subject' line summarising the letter's purpose|Official signature and stamp panel of the sender in italics|C
+Correct synonym of 'Amicable'?|Proud|Friendly|Hostile|Critical|B
+"वह इतनी कमजोर है कि बिना किसी सहारे के खड़ी भी नहीं हो सकती।" Choose the most appropriate English translation.|She is too weak to stand without any support|She is so weak to stand not with support|She is very weak that she cannot stand without any support|She is weak enough that she can stand without support|A
+If the municipal team _______ the water pipes earlier, the flash floods _______ damaged the street.|have repaired & will not|would repair & be not|had repaired & would not have|repaired & have not|C
+"The technician is checking the security server." Choose the correct passive voice.|The security server is checked by the technician|The security server checked by the technician|The security server was being checked by the technician|The security server is being checked by the technician|D
+'मृगनयन' एवं 'जन्मांध' शब्दों में क्रमशः कौन सा समास है?|तत्पुरुष समास, द्वंद्व समास|बहुव्रीहि समास, कर्मधारय समास|अव्ययीभाव समास, कर्मधारय समास|कर्मधारय समास, तत्पुरुष समास|D
+'वह घर अतिवृष्टि के कारण डूब गया।' - वाक्य में आए 'वह घर' में कौन सा विशेषण है?|क्रियात्मक विशेषण|सार्वनामिक विशेषण|संख्यावाचक विशेषण|परिमाणवाचक विशेषण|B
+'मसृण' और 'अंतरंग' के विलोम शब्द हैं-|तुच्छ, रंगहीन|द्रुत, बाहरी|रूक्ष, बहिरंग|यक्ष, आभ्यंतर|C
+निम्नलिखित में से कौनसा स्वर संधि का भेद नहीं है?|अयादि संधि|द्विगु संधि|यण संधि|दीर्घ संधि|B
+किसी महत्वपूर्ण विषय पर, प्रेस के लिए सम्यक रूप से अक्षरशः प्रकाशित करने हेतु दी जाने वाली सामग्री कहलाती है -|कार्यालय ज्ञापन|अनुस्मारक|प्रेस विज्ञप्ति|परिपत्र|C
+निम्नलिखित में से कौन सा वाक्य शुद्ध है?|उसके पास केवल मात्र एक रुपया रह गया।|वे गुनगुने गर्म पानी से स्नान करते हैं।|कमरे में बड़ा अँधेरा है।|वे सज्जन मेरे संबंधी हैं।|D
+किसी व्यक्ति या कार्य में त्रुटि व दोष ढूँढ़ना क्या कहलाता है?|आलोचना|समीक्षा|छिद्रान्वेषण|अन्वेषण|C
+शब्दों को पर्यायवाची से मिलाइए:~(शब्द) a. आँख  b. जल  c. तालाब  d. पृथ्वी~(पर्यायवाची) i. मेदिनी  ii. तड़ाग  iii. चक्षु  iv. तोय|a-iii, b-iv, c-ii, d-i|a-iii, b-iv, c-i, d-ii|a-iv, b-iii, c-i, d-ii|a-iii, b-ii, c-i, d-iv|A
+'आमदनी के सिर सेहरा' लोकोक्ति का अर्थ है-|अपने से अधिक योग्य व्यक्ति के सामने लज्जित होना|पारखियों के न रहने पर गुणों का प्रदर्शन|बिना परिश्रम के लाभ होना|जिसके पास धन है, वही बड़ा आदमी समझा जाता है|D|1
+सरकारी कार्यालयों में अंग्रेजी के 'Authority letter' के लिए कौन सा हिंदी शब्द प्रयोग किया जाता है?|आवेदन पत्र|प्राधिकार पत्र|अधिकार पत्र|पावती पत्र|B
+What is the main ecological benefit of denitrification?|It increases soil fertility|It removes excess nitrates from soil and water, preventing eutrophication|It makes nitrogen directly available to plants|It helps in fixation of atmospheric nitrogen|B
+Amphibians do not have -|Mucus gland|Scales|Gills or Lungs|Three chambered heart|B
+Kwashiorkor disease is primarily caused by deficiency of which essential nutrient in a child's diet?|Vitamin D|Protein|Protein and carbohydrate|Vitamin A|B
+Sonalika, Kalyan Sona and Sharbati Sonara are varieties of which Indian crop?|Potato|Wheat|Rice|Barley|B
+The primary ecological importance of the stratospheric ozone layer is that it:|Allows UV radiations to reach earth's surface as UV-B is good for health|Filters out harmful ultraviolet (UV-B) radiation from the Sun|Increases concentration of atmospheric oxygen|Produces nitrogen compounds essential for plants|B
+Why is it important for chromatin to condense into chromosomes during cell division?|To help the cell conserve more energy|To help in dissolution of nuclear membrane|To synthesize wide range of proteins|To ensure easy and equal distribution of nuclear material to the young cells|D
+Indian government banned export of the legs of these organisms to prevent ecological damage that increased pest populations. Identify the animal.|Mantis Shrimp|Indian Bullfrog|Giant river prawn|Indian crab|B
+What is the underlying biological principle that makes immunisation effective?|Ability of skin to block all known microbial entries|Immune system's memory of a specific infectious agent|Permanent strengthening of cell walls in response to heat|Amount of natural antibiotics in blood is enhanced by immunisation|B
+`.trim().split("\n").map(l=>{const p=l.split("|");return{q:p[0],o:p.slice(1,5),a:"ABCD".indexOf(p[5]),u:p[6]==="1"}});
+const N=D.length,T=150*60,L="ABCDE";let ans=Array(N).fill(-1),cur=0,left=T,iv;
+const $=i=>document.getElementById(i),br=s=>s.replace(/~/g,"<br>");
+function go(){$("start").classList.add("hide");$("test").classList.remove("hide");draw();iv=setInterval(()=>{left--;tick();if(left<=0)fin(false)},1000);tick()}
+function tick(){const m=Math.floor(left/60),s=left%60;$("tm").textContent="⏱ "+m+":"+String(s).padStart(2,"0")}
+function draw(){const d=D[cur];$("cnt").textContent="Q "+(cur+1)+"/"+N;$("q").innerHTML=(cur+1)+". "+br(d.q);
+$("os").innerHTML=d.o.map((t,i)=>`<button class="o ${ans[cur]===i?"s":""}" onclick="pick(${i})">(${L[i]}) ${t}</button>`).join("")+`<button class="o ${ans[cur]===4?"s":""}" onclick="pick(4)">(E) Question not attempted</button>`;
+$("pal").innerHTML=D.map((_,i)=>`<button class="${ans[i]===4?"e":ans[i]>=0?"a":""} ${i===cur?"c":""}" onclick="cur=${i};draw()">${i+1}</button>`).join("")}
+function pick(i){ans[cur]=i;draw()}
+function mv(x){cur=Math.min(N-1,Math.max(0,cur+x));draw();scrollTo(0,0)}
+function fin(ask){if(ask&&!window._c){$("cf").classList.remove("hide");scrollTo(0,0);return}clearInterval(iv);
+let c=0,w=0,s=0;D.forEach((d,i)=>{if(ans[i]<0||ans[i]===4)s++;else if(ans[i]===d.a)c++;else w++});
+const pos=c*2,neg=w*2/3,tot=pos-neg,mx=N*2,pc=tot/mx*100;
+const rv=D.map((d,i)=>{const sk=ans[i]<0||ans[i]===4,k=sk?"sk":ans[i]===d.a?"ok":"no";const st=k==="sk"?"Skipped (0)":k==="ok"?"Correct (+2)":"Wrong (−0.67)";
+return `<div class="rv ${k}"><b>${i+1}. ${br(d.q)}</b><br>Your answer: ${ans[i]<0?"Unattempted":ans[i]===4?"(E) Question not attempted":"("+L[ans[i]]+") "+d.o[ans[i]]}<br>Correct: <b>(${L[d.a]}) ${d.o[d.a]}</b> — <span class="${k}">${st}</span>${d.u?'<br><span class="note">⚠ Is answer ko aur verify kar lena</span>':""}</div>`}).join("");
+$("test").classList.add("hide");$("res").classList.remove("hide");
+$("res").innerHTML=`<div class="card"><h2>Result</h2><div class="g"><div><b class="ok">${c}</b>Correct</div><div><b class="no">${w}</b>Wrong</div><div><b class="sk">${s}</b>Skipped</div><div><b>${N}</b>Total Qs</div></div>
+<p>Calculation:<br>Sahi: ${c} × 2 = <b>+${pos}</b><br>Galat: ${w} × 2/3 = <b>−${neg.toFixed(2)}</b><br>Skipped / (E): ${s} × 0 = <b>0</b></p>
+<h3>Final Score: ${tot.toFixed(2)} / ${mx}</h3><h3>Percentage: ${pc.toFixed(2)}%</h3>
+<p>Accuracy (attempted me): ${c+w?(c/(c+w)*100).toFixed(1):0}%</p>
+<button class="p" onclick="location.reload()">Retry</button></div><div class="card"><h3>Question-wise Review</h3>${rv}</div>`;scrollTo(0,0)}
+</script></body></html>
